@@ -1,7 +1,46 @@
-# pine-strategies-backtested
+# Free Pine Script backtester
+Backtest a Pine Script v6 strategy free: paste it into [Sidechair's Pine Editor](https://sidechair.trading/pine?ref=gh-pine-strategies-backtested), press Ctrl+Enter, read the Strategy Tester. No TradingView plan, no account. This repo holds 73 ready-to-run `.pine` scripts with their measured results, losing ones included.
 
-Pine Script v6 strategies with their source and backtest results, losing ones included.
-Plus five indicators that keep score. Run any of them in your browser.
+Checked 2026-12-29: all 73 `.pine` files pass TradingView's public compile check with 0 errors. That check does not run them on a chart; each results table below states the date and bars it was measured on.
+
+## Quick start
+
+1. [Open the 9/21 EMA cross](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02Ci8vIExvbmcgb25seS4gQnV5IHdoZW4gdGhlIDktZGF5IEVNQSBjcm9zc2VzIGFib3ZlIHRoZSAyMS1kYXkgRU1BLgovLyBTZWxsIHdoZW4gaXQgY3Jvc3NlcyBiYWNrIHVuZGVyLCBvciBvbiBhbiA4JSBzdG9wLgpzdHJhdGVneSgiOS8yMSBFTUEgY3Jvc3NvdmVyIiwgb3ZlcmxheSA9IHRydWUsIGluaXRpYWxfY2FwaXRhbCA9IDEwMDAwMCwgZGVmYXVsdF9xdHlfdHlwZSA9IHN0cmF0ZWd5LnBlcmNlbnRfb2ZfZXF1aXR5LCBkZWZhdWx0X3F0eV92YWx1ZSA9IDk1LCBweXJhbWlkaW5nID0gMCwgY29tbWlzc2lvbl90eXBlID0gc3RyYXRlZ3kuY29tbWlzc2lvbi5wZXJjZW50LCBjb21taXNzaW9uX3ZhbHVlID0gMC4wMiwgc2xpcHBhZ2UgPSAxKQoKZmFzdExlbiA9IGlucHV0LmludCg5LCAiRmFzdCBFTUEiLCBtaW52YWwgPSAxKQpzbG93TGVuID0gaW5wdXQuaW50KDIxLCAiU2xvdyBFTUEiLCBtaW52YWwgPSAyKQpzdG9wUGN0ID0gaW5wdXQuZmxvYXQoOCwgIlN0b3AgJSIsIG1pbnZhbCA9IDAuNSkKCmZhc3QgPSB0YS5lbWEoY2xvc2UsIGZhc3RMZW4pCnNsb3cgPSB0YS5lbWEoY2xvc2UsIHNsb3dMZW4pCgppZiBzdHJhdGVneS5wb3NpdGlvbl9zaXplID09IDAgYW5kIHRhLmNyb3Nzb3ZlcihmYXN0LCBzbG93KQogICAgc3RyYXRlZ3kuZW50cnkoIkxvbmciLCBzdHJhdGVneS5sb25nKQppZiBzdHJhdGVneS5wb3NpdGlvbl9zaXplID4gMAogICAgc3RyYXRlZ3kuZXhpdCgiU3RvcCIsICJMb25nIiwgc3RvcCA9IHN0cmF0ZWd5LnBvc2l0aW9uX2F2Z19wcmljZSAqICgxIC0gc3RvcFBjdCAvIDEwMCkpCiAgICBpZiB0YS5jcm9zc3VuZGVyKGZhc3QsIHNsb3cpCiAgICAgICAgc3RyYXRlZ3kuY2xvc2UoIkxvbmciKQoKcGxvdChmYXN0LCAiRmFzdCBFTUEiLCBjb2xvciA9IGNvbG9yLnRlYWwpCnBsb3Qoc2xvdywgIlNsb3cgRU1BIiwgY29sb3IgPSBjb2xvci5vcmFuZ2UsIGxpbmV3aWR0aCA9IDIpCg&symbol=SPY&tf=1D&ref=gh-pine-strategies-backtested) in the editor. It loads on SPY daily.
+2. Press Ctrl+Enter if it isn't on the chart yet.
+3. Read the Strategy Tester: net profit, trades, max drawdown, profit factor. Change the symbol, timeframe or inputs and read it again.
+4. To test your own rules, [open an empty editor](https://sidechair.trading/pine?ref=gh-pine-strategies-backtested) and paste them over the starter code.
+
+The script the link opens, [`strategies/07-ema-9-21.pine`](strategies/07-ema-9-21.pine):
+
+```pine
+//@version=6
+// Long only. Buy when the 9-day EMA crosses above the 21-day EMA.
+// Sell when it crosses back under, or on an 8% stop.
+strategy("9/21 EMA crossover", overlay = true, initial_capital = 100000, default_qty_type = strategy.percent_of_equity, default_qty_value = 95, pyramiding = 0, commission_type = strategy.commission.percent, commission_value = 0.02, slippage = 1)
+
+fastLen = input.int(9, "Fast EMA", minval = 1)
+slowLen = input.int(21, "Slow EMA", minval = 2)
+stopPct = input.float(8, "Stop %", minval = 0.5)
+
+fast = ta.ema(close, fastLen)
+slow = ta.ema(close, slowLen)
+
+if strategy.position_size == 0 and ta.crossover(fast, slow)
+    strategy.entry("Long", strategy.long)
+if strategy.position_size > 0
+    strategy.exit("Stop", "Long", stop = strategy.position_avg_price * (1 - stopPct / 100))
+    if ta.crossunder(fast, slow)
+        strategy.close("Long")
+
+plot(fast, "Fast EMA", color = color.teal)
+plot(slow, "Slow EMA", color = color.orange, linewidth = 2)
+```
+
+It uses standard v6 (`strategy()`, `ta.*`, `input.*`), so it pastes into TradingView too. Costs are on: 0.02% commission and 1 tick of slippage a side. Results on another engine can differ by a few trades.
+
+Want a smaller set? [pine-v6-strategies-tested](https://github.com/sidechairhq/pine-v6-strategies-tested) has seven strategies on two markets each, every result published.
+
+## What's inside
 
 | What's inside | Tested on | Made money | Beat buy and hold |
 |---|---|---|---|
