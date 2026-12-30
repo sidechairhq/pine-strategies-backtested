@@ -1,7 +1,7 @@
 //@version=6
 // Long only. Buy a close above the 20-day high.
 // Sell a close below the 10-day low or 2 ATR under the signal close.
-strategy("Turtle 20/10 breakout", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2)
+strategy("Turtle 20/10 breakout", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2, margin_long = 50, margin_short = 50)
 
 hi = ta.highest(high, 20)[1]
 lo = ta.lowest(low, 10)[1]

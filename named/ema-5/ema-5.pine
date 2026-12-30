@@ -1,6 +1,6 @@
 //@version=6
 // Short only. An alert candle sits above the 5 EMA; short the close under its low, stop at its high, 3R target.
-strategy("5 EMA alert candle short", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2)
+strategy("5 EMA alert candle short", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2, margin_long = 50, margin_short = 50)
 
 e = ta.ema(close, 5)
 plot(e)

@@ -10,23 +10,24 @@ newSession = inRth and mins == 570
 [vw, hi, lo] = ta.vwap(hlc3, newSession, mult)
 atr = ta.atr(14)
 
+// The stop distance in ticks, set when the trade is signalled.
 var float riskPts = na
-canTrade = inRth and mins >= 600 and mins < 930 and not na(hi)
+canTrade = inRth and mins >= 600 and mins < 930 and not na(hi) and not session.islastbar
 
 if canTrade and strategy.position_size == 0
     if close < lo
-        riskPts := stopAtr * atr
+        riskPts := stopAtr * atr / syminfo.mintick
         strategy.entry("Long", strategy.long)
     if close > hi
-        riskPts := stopAtr * atr
+        riskPts := stopAtr * atr / syminfo.mintick
         strategy.entry("Short", strategy.short)
-if strategy.position_size > 0
-    strategy.exit("Exit long", "Long", stop = strategy.position_avg_price - riskPts, limit = vw)
-if strategy.position_size < 0
-    strategy.exit("Exit short", "Short", stop = strategy.position_avg_price + riskPts, limit = vw)
-if inRth and mins >= 930
+// The stop is a distance from the fill, so it works from the first bar. The target follows the VWAP line.
+if inRth and not na(riskPts)
+    strategy.exit("Exit long", "Long", loss = riskPts, limit = vw)
+    strategy.exit("Exit short", "Short", loss = riskPts, limit = vw)
+if mins >= 930 or session.islastbar
     strategy.cancel_all()
-    strategy.close_all()
+    strategy.close_all(immediately = session.islastbar)
 
 plot(inRth ? vw : na, "VWAP", color = color.orange, style = plot.style_linebr)
 plot(inRth ? hi : na, "Upper band", color = color.gray, style = plot.style_linebr)

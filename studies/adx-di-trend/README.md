@@ -1,6 +1,6 @@
 # ADX and DI trend on SPY: backtest results
 
-**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02CnN0cmF0ZWd5KCJBRFggYW5kIERJIHRyZW5kIiwgb3ZlcmxheSA9IHRydWUsIGluaXRpYWxfY2FwaXRhbCA9IDEwMDAwLCBkZWZhdWx0X3F0eV90eXBlID0gc3RyYXRlZ3kucGVyY2VudF9vZl9lcXVpdHksIGRlZmF1bHRfcXR5X3ZhbHVlID0gMTAwLCBjb21taXNzaW9uX3R5cGUgPSBzdHJhdGVneS5jb21taXNzaW9uLnBlcmNlbnQsIGNvbW1pc3Npb25fdmFsdWUgPSAwLjA1LCBzbGlwcGFnZSA9IDIpCi8vIExvbmcgb25seS4gQnV5IHdoZW4gK0RJIGNyb3NzZXMgb3ZlciAtREkgd2hpbGUgQURYICgxNCkgaXMgb3ZlciAyMC4gU2VsbCB3aGVuICtESSBjcm9zc2VzIGJhY2sgdW5kZXIgLURJLgpbZGlQbHVzLCBkaU1pbnVzLCBhZHhdID0gdGEuZG1pKDE0LCAxNCkKaWYgdGEuY3Jvc3NvdmVyKGRpUGx1cywgZGlNaW51cykgYW5kIGFkeCA-IDIwCiAgICBzdHJhdGVneS5lbnRyeSgiTG9uZyIsIHN0cmF0ZWd5LmxvbmcpCmlmIHRhLmNyb3NzdW5kZXIoZGlQbHVzLCBkaU1pbnVzKQogICAgc3RyYXRlZ3kuY2xvc2UoIkxvbmciKQo&symbol=SPY&tf=1D&ref=gh-study-adx-di-trend)**: no account needed.
+**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02CnN0cmF0ZWd5KCJBRFggYW5kIERJIHRyZW5kIiwgb3ZlcmxheSA9IHRydWUsIGluaXRpYWxfY2FwaXRhbCA9IDEwMDAwLCBkZWZhdWx0X3F0eV90eXBlID0gc3RyYXRlZ3kucGVyY2VudF9vZl9lcXVpdHksIGRlZmF1bHRfcXR5X3ZhbHVlID0gMTAwLCBjb21taXNzaW9uX3R5cGUgPSBzdHJhdGVneS5jb21taXNzaW9uLnBlcmNlbnQsIGNvbW1pc3Npb25fdmFsdWUgPSAwLjA1LCBzbGlwcGFnZSA9IDIsIG1hcmdpbl9sb25nID0gNTAsIG1hcmdpbl9zaG9ydCA9IDUwKQovLyBMb25nIG9ubHkuIEJ1eSB3aGVuICtESSBjcm9zc2VzIG92ZXIgLURJIHdoaWxlIEFEWCAoMTQpIGlzIG92ZXIgMjAuIFNlbGwgd2hlbiArREkgY3Jvc3NlcyBiYWNrIHVuZGVyIC1ESS4KW2RpUGx1cywgZGlNaW51cywgYWR4XSA9IHRhLmRtaSgxNCwgMTQpCmlmIHRhLmNyb3Nzb3ZlcihkaVBsdXMsIGRpTWludXMpIGFuZCBhZHggPiAyMAogICAgc3RyYXRlZ3kuZW50cnkoIkxvbmciLCBzdHJhdGVneS5sb25nKQppZiB0YS5jcm9zc3VuZGVyKGRpUGx1cywgZGlNaW51cykKICAgIHN0cmF0ZWd5LmNsb3NlKCJMb25nIikK&symbol=SPY&tf=1D&ref=gh-study-adx-di-trend)**: no account needed.
 
 ## Rules
 
@@ -10,18 +10,18 @@ Orders fill at the next bar's open. One position, the whole account.
 
 ## Results: SPY, 1D bars
 
-Dec 27, 2016 to Dec 24, 2026.
+Jan 3, 2017 to Dec 29, 2026.
 
 | Measure | Result |
 |---|---|
-| Return | +35.8% |
-| Buy and hold | +227.3% |
+| Return | +37.2% |
+| Buy and hold | +227.2% |
 | Trades | 41 |
-| Win rate | 43.90% |
-| Profit factor | 2.314 |
-| Max drawdown | 8.87% |
+| Win rate | 46.34% |
+| Profit factor | 2.336 |
+| Max drawdown | 10.35% |
 
-Read Dec 24, 16:14 UTC, with that day's bar still open. Return counts any open trade.
+Read December 30, 2026, on finished daily bars. Return counts any open trade. Max drawdown is the worst fall from a closing high to a later close, open trades included.
 
 ## Costs and assumptions
 

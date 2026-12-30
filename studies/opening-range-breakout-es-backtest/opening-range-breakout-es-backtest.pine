@@ -23,21 +23,19 @@ if inRth and barNo < rangeBars
 
 rng      = orHi - orLo
 canTrade = inRth and barNo >= rangeBars - 1 and mins < 930 and not na(rng)
-
-if canTrade and not done and strategy.position_size == 0
-    strategy.entry("Long", strategy.long, stop = orHi)
-    strategy.entry("Short", strategy.short, stop = orLo)
-if strategy.position_size != 0
+closed   = strategy.closedtrades
+if strategy.position_size != 0 or closed > nz(closed[1])
     done := true
-if strategy.position_size > 0
-    strategy.cancel("Short")
+
+// Both stops share one group, so a fill cancels the other. Each exit is placed with its entry and works from the fill.
+if canTrade and not done
+    strategy.entry("Long", strategy.long, stop = orHi, oca_name = "range", oca_type = strategy.oca.cancel)
+    strategy.entry("Short", strategy.short, stop = orLo, oca_name = "range", oca_type = strategy.oca.cancel)
     strategy.exit("Exit long", "Long", stop = orLo, limit = orHi + targetR * rng)
-if strategy.position_size < 0
-    strategy.cancel("Long")
     strategy.exit("Exit short", "Short", stop = orHi, limit = orLo - targetR * rng)
-if inRth and mins >= 930
+if mins >= 930 or session.islastbar
     strategy.cancel_all()
-    strategy.close_all()
+    strategy.close_all(immediately = session.islastbar)
 
 plot(inRth and barNo >= rangeBars ? orHi : na, "Range high", color = color.green, style = plot.style_linebr)
 plot(inRth and barNo >= rangeBars ? orLo : na, "Range low", color = color.red, style = plot.style_linebr)

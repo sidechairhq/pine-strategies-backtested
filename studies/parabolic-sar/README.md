@@ -1,6 +1,6 @@
 # Parabolic SAR flip on SPY: backtest results
 
-**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02CnN0cmF0ZWd5KCJQYXJhYm9saWMgU0FSIGZsaXAiLCBvdmVybGF5ID0gdHJ1ZSwgaW5pdGlhbF9jYXBpdGFsID0gMTAwMDAsIGRlZmF1bHRfcXR5X3R5cGUgPSBzdHJhdGVneS5wZXJjZW50X29mX2VxdWl0eSwgZGVmYXVsdF9xdHlfdmFsdWUgPSAxMDAsIGNvbW1pc3Npb25fdHlwZSA9IHN0cmF0ZWd5LmNvbW1pc3Npb24ucGVyY2VudCwgY29tbWlzc2lvbl92YWx1ZSA9IDAuMDUsIHNsaXBwYWdlID0gMikKLy8gTG9uZyBvbmx5LiBCdXkgd2hlbiB0aGUgUGFyYWJvbGljIFNBUiAoMC4wMiwgMC4wMiwgMC4yKSBkcm9wcyB1bmRlciBwcmljZSwgc2VsbCB3aGVuIGl0IGp1bXBzIGFib3ZlLgpzYXIgPSB0YS5zYXIoMC4wMiwgMC4wMiwgMC4yKQpwbG90KHNhciwgc3R5bGUgPSBwbG90LnN0eWxlX2NpcmNsZXMsIGNvbG9yID0gY2xvc2UgPiBzYXIgPyBjb2xvci5ncmVlbiA6IGNvbG9yLnJlZCkKaWYgY2xvc2UgPiBzYXIKICAgIHN0cmF0ZWd5LmVudHJ5KCJMb25nIiwgc3RyYXRlZ3kubG9uZykKaWYgY2xvc2UgPCBzYXIKICAgIHN0cmF0ZWd5LmNsb3NlKCJMb25nIikK&symbol=SPY&tf=1D&ref=gh-study-parabolic-sar)**: no account needed.
+**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02CnN0cmF0ZWd5KCJQYXJhYm9saWMgU0FSIGZsaXAiLCBvdmVybGF5ID0gdHJ1ZSwgaW5pdGlhbF9jYXBpdGFsID0gMTAwMDAsIGRlZmF1bHRfcXR5X3R5cGUgPSBzdHJhdGVneS5wZXJjZW50X29mX2VxdWl0eSwgZGVmYXVsdF9xdHlfdmFsdWUgPSAxMDAsIGNvbW1pc3Npb25fdHlwZSA9IHN0cmF0ZWd5LmNvbW1pc3Npb24ucGVyY2VudCwgY29tbWlzc2lvbl92YWx1ZSA9IDAuMDUsIHNsaXBwYWdlID0gMiwgbWFyZ2luX2xvbmcgPSA1MCwgbWFyZ2luX3Nob3J0ID0gNTApCi8vIExvbmcgb25seS4gQnV5IHdoZW4gdGhlIFBhcmFib2xpYyBTQVIgKDAuMDIsIDAuMDIsIDAuMikgZHJvcHMgdW5kZXIgcHJpY2UsIHNlbGwgd2hlbiBpdCBqdW1wcyBhYm92ZS4Kc2FyID0gdGEuc2FyKDAuMDIsIDAuMDIsIDAuMikKcGxvdChzYXIsIHN0eWxlID0gcGxvdC5zdHlsZV9jaXJjbGVzLCBjb2xvciA9IGNsb3NlID4gc2FyID8gY29sb3IuZ3JlZW4gOiBjb2xvci5yZWQpCmlmIGNsb3NlID4gc2FyCiAgICBzdHJhdGVneS5lbnRyeSgiTG9uZyIsIHN0cmF0ZWd5LmxvbmcpCmlmIGNsb3NlIDwgc2FyCiAgICBzdHJhdGVneS5jbG9zZSgiTG9uZyIpCg&symbol=SPY&tf=1D&ref=gh-study-parabolic-sar)**: no account needed.
 
 ## Rules
 
@@ -10,18 +10,18 @@ Orders fill at the next bar's open. One position, the whole account.
 
 ## Results: SPY, 1D bars
 
-Dec 27, 2016 to Dec 24, 2026.
+Jan 3, 2017 to Dec 29, 2026.
 
 | Measure | Result |
 |---|---|
-| Return | +77.9% |
-| Buy and hold | +227.3% |
-| Trades | 132 |
-| Win rate | 46.97% |
-| Profit factor | 1.406 |
-| Max drawdown | 23.91% |
+| Return | +78.3% |
+| Buy and hold | +227.2% |
+| Trades | 121 |
+| Win rate | 51.24% |
+| Profit factor | 1.410 |
+| Max drawdown | 24.02% |
 
-Read Dec 24, 16:14 UTC, with that day's bar still open. Return counts any open trade.
+Read December 30, 2026, on finished daily bars. Return counts any open trade. Max drawdown is the worst fall from a closing high to a later close, open trades included.
 
 ## Costs and assumptions
 

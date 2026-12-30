@@ -2,15 +2,12 @@
 strategy("NR7 breakout, QQQ", overlay = true, initial_capital = 100000, default_qty_type = strategy.percent_of_equity, default_qty_value = 95, pyramiding = 0, commission_type = strategy.commission.percent, commission_value = 0.02, slippage = 1)
 rng = high - low
 nr7 = rng <= ta.lowest(rng, 7)
-var float sl = na
 var int held = 0
+held := strategy.position_size > 0 ? held + 1 : 0
 if nr7 and strategy.position_size == 0
-    sl := low
     strategy.entry("Long", strategy.long, stop = high + syminfo.mintick)
-if strategy.position_size > 0
-    held += 1
-    strategy.exit("Stop", "Long", stop = sl)
+    strategy.exit("Stop", "Long", stop = low)
 else
-    held := 0
+    strategy.cancel("Long")
 if held >= 3
     strategy.close("Long")

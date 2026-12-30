@@ -1,9 +1,9 @@
 # RSI(14) 30/70 reversal on JPM: backtest results
 
-**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02CnN0cmF0ZWd5KCJSU0koMTQpIDMwLzcwLCBKUE0iLCBvdmVybGF5ID0gdHJ1ZSwgaW5pdGlhbF9jYXBpdGFsID0gMTAwMDAwLCBkZWZhdWx0X3F0eV90eXBlID0gc3RyYXRlZ3kucGVyY2VudF9vZl9lcXVpdHksIGRlZmF1bHRfcXR5X3ZhbHVlID0gOTUsIHB5cmFtaWRpbmcgPSAwLCBjb21taXNzaW9uX3R5cGUgPSBzdHJhdGVneS5jb21taXNzaW9uLnBlcmNlbnQsIGNvbW1pc3Npb25fdmFsdWUgPSAwLjAyLCBzbGlwcGFnZSA9IDEpCnIgPSB0YS5yc2koY2xvc2UsIDE0KQppZiB0YS5jcm9zc3VuZGVyKHIsIDMwKQogICAgc3RyYXRlZ3kuZW50cnkoIkxvbmciLCBzdHJhdGVneS5sb25nKQppZiBzdHJhdGVneS5wb3NpdGlvbl9zaXplID4gMCBhbmQgdGEuY3Jvc3NvdmVyKHIsIDcwKQogICAgc3RyYXRlZ3kuY2xvc2UoIkxvbmciKQo&symbol=JPM&tf=1D&ref=gh-study-rsi-14-oversold-overbought-jpm)**: no account needed.
+**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02CnN0cmF0ZWd5KCJSU0koMTQpIDMwLzcwLCBKUE0iLCBvdmVybGF5ID0gdHJ1ZSwgaW5pdGlhbF9jYXBpdGFsID0gMTAwMDAwLCBkZWZhdWx0X3F0eV90eXBlID0gc3RyYXRlZ3kucGVyY2VudF9vZl9lcXVpdHksIGRlZmF1bHRfcXR5X3ZhbHVlID0gOTUsIHB5cmFtaWRpbmcgPSAwLCBjb21taXNzaW9uX3R5cGUgPSBzdHJhdGVneS5jb21taXNzaW9uLnBlcmNlbnQsIGNvbW1pc3Npb25fdmFsdWUgPSAwLjAyLCBzbGlwcGFnZSA9IDEpCnIgPSB0YS5yc2koY2xvc2UsIDE0KQpjcm9zc1VuZGVyMzAgPSB0YS5jcm9zc3VuZGVyKHIsIDMwKQpjcm9zc092ZXI3MCA9IHRhLmNyb3Nzb3ZlcihyLCA3MCkKaWYgY3Jvc3NVbmRlcjMwCiAgICBzdHJhdGVneS5lbnRyeSgiTG9uZyIsIHN0cmF0ZWd5LmxvbmcpCmlmIHN0cmF0ZWd5LnBvc2l0aW9uX3NpemUgPiAwIGFuZCBjcm9zc092ZXI3MAogICAgc3RyYXRlZ3kuY2xvc2UoIkxvbmciKQo&symbol=JPM&tf=1D&ref=gh-study-rsi-14-oversold-overbought-jpm)**: no account needed.
 **[Read the full study](https://sidechair.trading/backtests/rsi-14-oversold-overbought-jpm?ref=gh-study-rsi-14-oversold-overbought-jpm)**: trades, years and limits.
 
-RSI(14) 30/70 reversal on JPM, tested Jan 2007 to Dec 2026 on 5,022 daily bars: 19 trades, 79% won, profit factor 3.30, net +190% against +508% for buy and hold.
+RSI(14) 30/70 reversal on JPM, tested Jan 2007 to Dec 2026 on 5,021 daily bars: 19 trades, 79% won, profit factor 3.30, net +191% against +508% for buy and hold.
 
 ## Rules
 
@@ -15,7 +15,7 @@ RSI(14) 30/70 reversal on JPM, tested Jan 2007 to Dec 2026 on 5,022 daily bars: 
 
 | Measure | Result |
 |---|---|
-| Net profit | $190,355 (+190.4%) |
+| Net profit | $190,815 (+190.8%) |
 | Final equity | $290,815 |
 | Buy and hold return | +508.4% |
 | Yearly growth, strategy | +5.5% |
@@ -23,7 +23,7 @@ RSI(14) 30/70 reversal on JPM, tested Jan 2007 to Dec 2026 on 5,022 daily bars: 
 | Trades | 19 |
 | Win rate | 78.9% (15 of 19) |
 | Profit factor | 3.30 |
-| Max drawdown, strategy | $106,963 (64.3%) |
+| Max drawdown, strategy | $109,476 (65.4%) |
 | Max drawdown, buy and hold | 70.1% |
 | Average trade | $10,019 (+6.68%) |
 | Average win | $18,200 |
@@ -33,7 +33,7 @@ RSI(14) 30/70 reversal on JPM, tested Jan 2007 to Dec 2026 on 5,022 daily bars: 
 | Time in the market | 43% |
 | Commission paid | $1,386 on $100,000 starting capital |
 
-Figures from the study page, updated December 17, 2026.
+Figures from the study page, updated December 30, 2026. Net profit counts any open trade. Max drawdown is the worst fall from a closing high to a later close, open trades included.
 
 ## Costs and assumptions
 

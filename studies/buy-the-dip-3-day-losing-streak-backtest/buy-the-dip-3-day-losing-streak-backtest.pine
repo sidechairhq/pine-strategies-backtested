@@ -10,7 +10,8 @@ streak := close < close[1] ? streak + 1 : 0
 var int held = 0
 held := strategy.position_size > 0 ? held + 1 : 0
 
-trendOk = trendLen == 0 or close > ta.sma(close, trendLen)
+trend = ta.sma(close, math.max(1, trendLen))
+trendOk = trendLen == 0 or close > trend
 
 if streak >= streakLen and trendOk and strategy.position_size == 0
     strategy.entry("Long", strategy.long)

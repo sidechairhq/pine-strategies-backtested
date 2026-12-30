@@ -22,9 +22,9 @@ Browse them on the site: [all strategy backtests](https://sidechair.trading/back
 
 ## What the numbers say
 
-- 69 of 78 made money after costs.
+- 70 of 78 made money after costs.
 - 16 beat buy and hold on the same market and window.
-- The nine losers are in the file, with the same detail.
+- The eight losers are in the file, with the same detail.
 
 ## Load it
 
@@ -54,8 +54,8 @@ print(df[df.net_return_pct > df.buy_hold_return_pct][["strategy", "net_return_pc
 | `trades` | Number of trades. |
 | `win_rate_pct` | Share of trades that made money, in percent. |
 | `profit_factor` | Gross profit divided by gross loss. |
-| `net_return_pct` | Net profit after costs, as a percent of starting capital. |
-| `max_drawdown_pct` | Biggest fall from the closed-trade peak. Open profit given back isn't counted. |
+| `net_return_pct` | Return after costs, any open trade included, as a percent of starting capital. |
+| `max_drawdown_pct` | Worst fall from a closing high to a later close, open trades included. |
 | `buy_hold_return_pct` | Return from holding the same market over the same window. |
 | `run_date` | Day the backtest ran. |
 | `source_page` | Page with the script and the full report. |

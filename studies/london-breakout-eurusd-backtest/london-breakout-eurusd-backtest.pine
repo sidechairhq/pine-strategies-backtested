@@ -22,20 +22,22 @@ if hour == 7
     asLo := math.min(asLo, low)
 
 rng      = asHi - asLo
-canTrade = hour >= 7 and hour < 11 and dayofweek >= dayofweek.monday and dayofweek <= dayofweek.friday and not na(rng) and rng > 0
+canTrade = hour >= 7 and hour < 10 and dayofweek >= dayofweek.monday and dayofweek <= dayofweek.friday and not na(rng) and rng > 0
 
-if canTrade and not done and strategy.position_size == 0
-    strategy.entry("Long", strategy.long, stop = asHi)
-    strategy.entry("Short", strategy.short, stop = asLo)
-if strategy.position_size != 0
+closed   = strategy.closedtrades
+if strategy.position_size != 0 or closed > nz(closed[1])
     done := true
-if strategy.position_size > 0
-    strategy.cancel("Short")
+
+// Both stops share one group, so a fill cancels the other. Each exit is placed with its entry and works from the fill.
+if canTrade and not done
+    strategy.entry("Long", strategy.long, stop = asHi, oca_name = "range", oca_type = strategy.oca.cancel)
+    strategy.entry("Short", strategy.short, stop = asLo, oca_name = "range", oca_type = strategy.oca.cancel)
     strategy.exit("Exit long", "Long", stop = asLo, limit = asHi + targetR * rng)
-if strategy.position_size < 0
-    strategy.cancel("Long")
     strategy.exit("Exit short", "Short", stop = asHi, limit = asLo - targetR * rng)
-if hour >= endHour
+if hour >= 10
+    strategy.cancel("Long")
+    strategy.cancel("Short")
+if hour >= endHour - 1
     strategy.cancel_all()
     strategy.close_all()
 

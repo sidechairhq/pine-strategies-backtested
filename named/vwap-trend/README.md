@@ -1,6 +1,6 @@
 # 20-day VWAP trend
 
-**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02Ci8vIExvbmcgYWJvdmUgYSAyMC1kYXkgcm9sbGluZyBWV0FQLCBzaG9ydCBiZWxvdyBpdC4Kc3RyYXRlZ3koIjIwLWRheSBWV0FQIHRyZW5kIiwgb3ZlcmxheSA9IHRydWUsIGluaXRpYWxfY2FwaXRhbCA9IDEwMDAwLCBkZWZhdWx0X3F0eV90eXBlID0gc3RyYXRlZ3kucGVyY2VudF9vZl9lcXVpdHksIGRlZmF1bHRfcXR5X3ZhbHVlID0gMTAwLCBjb21taXNzaW9uX3R5cGUgPSBzdHJhdGVneS5jb21taXNzaW9uLnBlcmNlbnQsIGNvbW1pc3Npb25fdmFsdWUgPSAwLjA1LCBzbGlwcGFnZSA9IDIpCgp2ID0gdGEuc21hKGhsYzMgKiB2b2x1bWUsIDIwKSAvIHRhLnNtYSh2b2x1bWUsIDIwKQpwbG90KHYsIGNvbG9yID0gY29sb3Iub3JhbmdlKQppZiBjbG9zZSA-IHYgYW5kIHN0cmF0ZWd5LnBvc2l0aW9uX3NpemUgPD0gMAogICAgc3RyYXRlZ3kuZW50cnkoIkxvbmciLCBzdHJhdGVneS5sb25nKQppZiBjbG9zZSA8IHYgYW5kIHN0cmF0ZWd5LnBvc2l0aW9uX3NpemUgPj0gMAogICAgc3RyYXRlZ3kuZW50cnkoIlNob3J0Iiwgc3RyYXRlZ3kuc2hvcnQpCg&symbol=QQQ&tf=1D&ref=gh-strat-vwap-trend)**: no account needed.
+**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02Ci8vIExvbmcgYWJvdmUgYSAyMC1kYXkgcm9sbGluZyBWV0FQLCBzaG9ydCBiZWxvdyBpdC4Kc3RyYXRlZ3koIjIwLWRheSBWV0FQIHRyZW5kIiwgb3ZlcmxheSA9IHRydWUsIGluaXRpYWxfY2FwaXRhbCA9IDEwMDAwLCBkZWZhdWx0X3F0eV90eXBlID0gc3RyYXRlZ3kucGVyY2VudF9vZl9lcXVpdHksIGRlZmF1bHRfcXR5X3ZhbHVlID0gMTAwLCBjb21taXNzaW9uX3R5cGUgPSBzdHJhdGVneS5jb21taXNzaW9uLnBlcmNlbnQsIGNvbW1pc3Npb25fdmFsdWUgPSAwLjA1LCBzbGlwcGFnZSA9IDIsIG1hcmdpbl9sb25nID0gNTAsIG1hcmdpbl9zaG9ydCA9IDUwKQoKdiA9IHRhLnNtYShobGMzICogdm9sdW1lLCAyMCkgLyB0YS5zbWEodm9sdW1lLCAyMCkKcGxvdCh2LCBjb2xvciA9IGNvbG9yLm9yYW5nZSkKaWYgY2xvc2UgPiB2IGFuZCBzdHJhdGVneS5wb3NpdGlvbl9zaXplIDw9IDAKICAgIHN0cmF0ZWd5LmVudHJ5KCJMb25nIiwgc3RyYXRlZ3kubG9uZykKaWYgY2xvc2UgPCB2IGFuZCBzdHJhdGVneS5wb3NpdGlvbl9zaXplID49IDAKICAgIHN0cmF0ZWd5LmVudHJ5KCJTaG9ydCIsIHN0cmF0ZWd5LnNob3J0KQo&symbol=QQQ&tf=1D&ref=gh-strat-vwap-trend)**: no account needed.
 
 ## Rules (our version)
 
@@ -13,19 +13,20 @@ The intraday idea resets VWAP each session. Daily bars need a rolling one, so th
 
 ## Tested on QQQ, daily bars
 
-Dec 27, 2016 to Dec 23, 2026.
+Jan 3, 2017 to Dec 29, 2026.
 
 | Measure | Result |
 |---|---|
-| Return | −28.3% |
-| Buy and hold | +460.3% |
-| Closed trades | 406 |
-| Win rate | 20.20% |
-| Profit factor | 0.901 |
-| Max drawdown | 38.84% |
+| Return | −24.9% |
+| Buy and hold | +465.5% |
+| Closed trades | 264 |
+| Win rate | 31.06% |
+| Profit factor | 0.914 |
+| Max drawdown | 43.78% |
 
-Read Dec 23, 19:12 UTC, with that day's bar still open.
+Read December 30, 2026, on finished daily bars.
 Return counts any open trade.
+Max drawdown is the worst fall from a closing high to a later close, open trades included.
 Costs: 0.05% commission, 2 ticks slippage, $10,000 account, 100% of equity per trade.
 
 Source: [vwap-trend.pine](vwap-trend.pine). [All strategies](../../README.md).

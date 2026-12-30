@@ -1,6 +1,6 @@
 # CCI 100 trend on QQQ: backtest results
 
-**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02CnN0cmF0ZWd5KCJDQ0kgMTAwIHRyZW5kIiwgb3ZlcmxheSA9IHRydWUsIGluaXRpYWxfY2FwaXRhbCA9IDEwMDAwLCBkZWZhdWx0X3F0eV90eXBlID0gc3RyYXRlZ3kucGVyY2VudF9vZl9lcXVpdHksIGRlZmF1bHRfcXR5X3ZhbHVlID0gMTAwLCBjb21taXNzaW9uX3R5cGUgPSBzdHJhdGVneS5jb21taXNzaW9uLnBlcmNlbnQsIGNvbW1pc3Npb25fdmFsdWUgPSAwLjA1LCBzbGlwcGFnZSA9IDIpCi8vIExvbmcgb25seS4gQnV5IHdoZW4gdGhlIDIwLXBlcmlvZCBDQ0kgY3Jvc3NlcyB1cCB0aHJvdWdoICsxMDAuIFNlbGwgd2hlbiBpdCBmYWxscyBiYWNrIHVuZGVyIDAuCmNjaSA9IHRhLmNjaShjbG9zZSwgMjApCmlmIHRhLmNyb3Nzb3ZlcihjY2ksIDEwMCkKICAgIHN0cmF0ZWd5LmVudHJ5KCJMb25nIiwgc3RyYXRlZ3kubG9uZykKaWYgdGEuY3Jvc3N1bmRlcihjY2ksIDApCiAgICBzdHJhdGVneS5jbG9zZSgiTG9uZyIpCg&symbol=QQQ&tf=1D&ref=gh-study-cci-100)**: no account needed.
+**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02CnN0cmF0ZWd5KCJDQ0kgMTAwIHRyZW5kIiwgb3ZlcmxheSA9IHRydWUsIGluaXRpYWxfY2FwaXRhbCA9IDEwMDAwLCBkZWZhdWx0X3F0eV90eXBlID0gc3RyYXRlZ3kucGVyY2VudF9vZl9lcXVpdHksIGRlZmF1bHRfcXR5X3ZhbHVlID0gMTAwLCBjb21taXNzaW9uX3R5cGUgPSBzdHJhdGVneS5jb21taXNzaW9uLnBlcmNlbnQsIGNvbW1pc3Npb25fdmFsdWUgPSAwLjA1LCBzbGlwcGFnZSA9IDIsIG1hcmdpbl9sb25nID0gNTAsIG1hcmdpbl9zaG9ydCA9IDUwKQovLyBMb25nIG9ubHkuIEJ1eSB3aGVuIHRoZSAyMC1wZXJpb2QgQ0NJIGNyb3NzZXMgdXAgdGhyb3VnaCArMTAwLiBTZWxsIHdoZW4gaXQgZmFsbHMgYmFjayB1bmRlciAwLgpjY2kgPSB0YS5jY2koY2xvc2UsIDIwKQppZiB0YS5jcm9zc292ZXIoY2NpLCAxMDApCiAgICBzdHJhdGVneS5lbnRyeSgiTG9uZyIsIHN0cmF0ZWd5LmxvbmcpCmlmIHRhLmNyb3NzdW5kZXIoY2NpLCAwKQogICAgc3RyYXRlZ3kuY2xvc2UoIkxvbmciKQo&symbol=QQQ&tf=1D&ref=gh-study-cci-100)**: no account needed.
 
 ## Rules
 
@@ -10,18 +10,18 @@ Orders fill at the next bar's open. One position, the whole account.
 
 ## Results: QQQ, 1D bars
 
-Dec 27, 2016 to Dec 24, 2026.
+Jan 3, 2017 to Dec 29, 2026.
 
 | Measure | Result |
 |---|---|
-| Return | +137.5% |
-| Buy and hold | +467.1% |
-| Trades | 78 |
-| Win rate | 42.31% |
-| Profit factor | 2.081 |
-| Max drawdown | 15.58% |
+| Return | +135.6% |
+| Buy and hold | +465.5% |
+| Trades | 71 |
+| Win rate | 46.48% |
+| Profit factor | 2.076 |
+| Max drawdown | 15.66% |
 
-Read Dec 24, 16:14 UTC, with that day's bar still open. Return counts any open trade.
+Read December 30, 2026, on finished daily bars. Return counts any open trade. Max drawdown is the worst fall from a closing high to a later close, open trades included.
 
 ## Costs and assumptions
 

@@ -4,24 +4,22 @@ var float orHigh = na
 var float orLow = na
 var bool traded = false
 minsIn = hour * 60 + minute - 0
-if session.isfirstbar
+if session.isfirstbar or minsIn == 0
     orHigh := high
     orLow := low
     traded := false
-else if minsIn < 30
+else if minsIn > 0 and minsIn < 30
     orHigh := math.max(orHigh, high)
     orLow := math.min(orLow, low)
-lastBar = hour * 60 + minute >= 1425
+lastBar = hour * 60 + minute >= 1425 or session.islastbar
 canTrade = minsIn >= 30 and not lastBar and not traded and strategy.position_size == 0
 if canTrade and close > orHigh
     strategy.entry("Long", strategy.long)
+    strategy.exit("Stop long", "Long", stop = orLow)
     traded := true
 if canTrade and close < orLow
     strategy.entry("Short", strategy.short)
-    traded := true
-if strategy.position_size > 0
-    strategy.exit("Stop long", "Long", stop = orLow)
-if strategy.position_size < 0
     strategy.exit("Stop short", "Short", stop = orHigh)
+    traded := true
 if lastBar
     strategy.close_all()

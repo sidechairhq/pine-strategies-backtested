@@ -1,6 +1,6 @@
 //@version=6
 // Fade a sweep of the 20-bar high or low. Stop at the sweep tip, 2R target.
-strategy("Liquidity sweep reversal", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2)
+strategy("Liquidity sweep reversal", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2, margin_long = 50, margin_short = 50)
 
 lo = ta.lowest(low, 20)[1]
 hi = ta.highest(high, 20)[1]

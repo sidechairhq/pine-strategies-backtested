@@ -1,7 +1,7 @@
 //@version=6
 // Long only. Buy when the 14-day RSI drops under 30.
 // Sell when it recovers to 50, after 60 days, or on a 10% stop.
-strategy("RSI(14) oversold bounce", overlay = true, initial_capital = 100000, default_qty_type = strategy.percent_of_equity, default_qty_value = 95, pyramiding = 0, commission_type = strategy.commission.percent, commission_value = 0.02, slippage = 1)
+strategy("RSI(14) oversold bounce", overlay = true, initial_capital = 100000, default_qty_type = strategy.percent_of_equity, default_qty_value = 95, pyramiding = 0, margin_long = 50, commission_type = strategy.commission.percent, commission_value = 0.02, slippage = 1)
 
 rsiLen = input.int(14, "RSI length", minval = 2)
 rsiBuy = input.float(30, "Buy below")

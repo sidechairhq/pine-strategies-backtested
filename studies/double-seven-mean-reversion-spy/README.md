@@ -1,9 +1,9 @@
 # Double 7s mean reversion on SPY: backtest results
 
-**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02CnN0cmF0ZWd5KCJEb3VibGUgN3MsIFNQWSIsIG92ZXJsYXkgPSB0cnVlLCBpbml0aWFsX2NhcGl0YWwgPSAxMDAwMDAsIGRlZmF1bHRfcXR5X3R5cGUgPSBzdHJhdGVneS5wZXJjZW50X29mX2VxdWl0eSwgZGVmYXVsdF9xdHlfdmFsdWUgPSA5NSwgcHlyYW1pZGluZyA9IDAsIGNvbW1pc3Npb25fdHlwZSA9IHN0cmF0ZWd5LmNvbW1pc3Npb24ucGVyY2VudCwgY29tbWlzc2lvbl92YWx1ZSA9IDAuMDIsIHNsaXBwYWdlID0gMSkKdHJlbmQgPSB0YS5zbWEoY2xvc2UsIDIwMCkKaWYgY2xvc2UgPiB0cmVuZCBhbmQgY2xvc2UgPD0gdGEubG93ZXN0KGNsb3NlLCA3KSBhbmQgc3RyYXRlZ3kucG9zaXRpb25fc2l6ZSA9PSAwCiAgICBzdHJhdGVneS5lbnRyeSgiTG9uZyIsIHN0cmF0ZWd5LmxvbmcpCmlmIHN0cmF0ZWd5LnBvc2l0aW9uX3NpemUgPiAwIGFuZCBjbG9zZSA-PSB0YS5oaWdoZXN0KGNsb3NlLCA3KQogICAgc3RyYXRlZ3kuY2xvc2UoIkxvbmciKQo&symbol=SPY&tf=1D&ref=gh-study-double-seven-mean-reversion-spy)**: no account needed.
+**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02CnN0cmF0ZWd5KCJEb3VibGUgN3MsIFNQWSIsIG92ZXJsYXkgPSB0cnVlLCBpbml0aWFsX2NhcGl0YWwgPSAxMDAwMDAsIGRlZmF1bHRfcXR5X3R5cGUgPSBzdHJhdGVneS5wZXJjZW50X29mX2VxdWl0eSwgZGVmYXVsdF9xdHlfdmFsdWUgPSA5NSwgcHlyYW1pZGluZyA9IDAsIGNvbW1pc3Npb25fdHlwZSA9IHN0cmF0ZWd5LmNvbW1pc3Npb24ucGVyY2VudCwgY29tbWlzc2lvbl92YWx1ZSA9IDAuMDIsIHNsaXBwYWdlID0gMSkKdHJlbmQgPSB0YS5zbWEoY2xvc2UsIDIwMCkKbG93NyA9IHRhLmxvd2VzdChjbG9zZSwgNykKaGlnaDcgPSB0YS5oaWdoZXN0KGNsb3NlLCA3KQppZiBjbG9zZSA-IHRyZW5kIGFuZCBjbG9zZSA8PSBsb3c3IGFuZCBzdHJhdGVneS5wb3NpdGlvbl9zaXplID09IDAKICAgIHN0cmF0ZWd5LmVudHJ5KCJMb25nIiwgc3RyYXRlZ3kubG9uZykKaWYgc3RyYXRlZ3kucG9zaXRpb25fc2l6ZSA-IDAgYW5kIGNsb3NlID49IGhpZ2g3CiAgICBzdHJhdGVneS5jbG9zZSgiTG9uZyIpCg&symbol=SPY&tf=1D&ref=gh-study-double-seven-mean-reversion-spy)**: no account needed.
 **[Read the full study](https://sidechair.trading/backtests/double-seven-mean-reversion-spy?ref=gh-study-double-seven-mean-reversion-spy)**: trades, years and limits.
 
-Double 7s mean reversion on SPY, tested Jan 2007 to Dec 2026 on 5,021 daily bars: 283 trades, 67% won, profit factor 1.81, net +148% against +389% for buy and hold.
+Double 7s mean reversion on SPY, tested Jan 2007 to Dec 2026 on 5,021 daily bars: 191 trades, 72% won, profit factor 1.82, net +134% against +389% for buy and hold.
 
 ## Rules
 
@@ -16,25 +16,25 @@ Double 7s mean reversion on SPY, tested Jan 2007 to Dec 2026 on 5,021 daily bars
 
 | Measure | Result |
 |---|---|
-| Net profit | $148,399 (+148.4%) |
-| Final equity | $248,399 |
+| Net profit | $134,157 (+134.2%) |
+| Final equity | $234,157 |
 | Buy and hold return | +389.4% |
-| Yearly growth, strategy | +4.7% |
+| Yearly growth, strategy | +4.4% |
 | Yearly growth, buy and hold | +8.3% |
-| Trades | 283 |
-| Win rate | 66.8% (189 of 283) |
-| Profit factor | 1.81 |
-| Max drawdown, strategy | $30,250 (17.2%) |
+| Trades | 191 |
+| Win rate | 72.3% (138 of 191) |
+| Profit factor | 1.82 |
+| Max drawdown, strategy | $24,984 (13.5%) |
 | Max drawdown, buy and hold | 56.5% |
-| Average trade | $524 (+0.35%) |
-| Average win | $1,755 |
-| Average loss | $1,949 |
-| Largest win | $11,555 |
-| Largest loss | $10,197 |
-| Time in the market | 24% |
-| Commission paid | $17,199 on $100,000 starting capital |
+| Average trade | $702 (+0.49%) |
+| Average win | $2,162 |
+| Average loss | $3,098 |
+| Largest win | $7,473 |
+| Largest loss | $9,315 |
+| Time in the market | 29% |
+| Commission paid | $11,268 on $100,000 starting capital |
 
-Figures from the study page, updated December 17, 2026.
+Figures from the study page, updated December 30, 2026. Net profit counts any open trade. Max drawdown is the worst fall from a closing high to a later close, open trades included.
 
 ## Costs and assumptions
 

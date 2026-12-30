@@ -1,6 +1,6 @@
 //@version=6
 // First close outside the week's first daily bar. Stop at the other side, 2R target, flat on Friday.
-strategy("Weekly opening range breakout", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2)
+strategy("Weekly opening range breakout", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2, margin_long = 50, margin_short = 50)
 
 newWeek = ta.change(time("W")) != 0
 var float orH = na

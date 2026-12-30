@@ -1,6 +1,6 @@
 //@version=6
 // The first daily candle of a week sets direction. Stop at its other end, 10R target, flat on Friday.
-strategy("First candle of the week", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2)
+strategy("First candle of the week", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2, margin_long = 50, margin_short = 50)
 
 newWeek = ta.change(time("W")) != 0
 if newWeek and close > open

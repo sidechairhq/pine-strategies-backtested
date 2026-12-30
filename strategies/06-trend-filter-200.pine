@@ -1,7 +1,7 @@
 //@version=6
 // Long only. Own it while the close is above its 200-day average.
 // Step aside when it closes below, or on a 15% stop.
-strategy("200-day trend filter", overlay = true, initial_capital = 100000, default_qty_type = strategy.percent_of_equity, default_qty_value = 95, pyramiding = 0, commission_type = strategy.commission.percent, commission_value = 0.02, slippage = 1)
+strategy("200-day trend filter", overlay = true, initial_capital = 100000, default_qty_type = strategy.percent_of_equity, default_qty_value = 95, pyramiding = 0, margin_long = 50, commission_type = strategy.commission.percent, commission_value = 0.02, slippage = 1)
 
 len = input.int(200, "Average", minval = 2)
 stopPct = input.float(15, "Stop %", minval = 0.5)

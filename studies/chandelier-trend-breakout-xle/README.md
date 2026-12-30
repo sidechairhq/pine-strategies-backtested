@@ -3,7 +3,7 @@
 **[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02CnN0cmF0ZWd5KCJDaGFuZGVsaWVyIGJyZWFrb3V0LCBYTEUiLCBvdmVybGF5ID0gdHJ1ZSwgaW5pdGlhbF9jYXBpdGFsID0gMTAwMDAwLCBkZWZhdWx0X3F0eV90eXBlID0gc3RyYXRlZ3kucGVyY2VudF9vZl9lcXVpdHksIGRlZmF1bHRfcXR5X3ZhbHVlID0gOTUsIHB5cmFtaWRpbmcgPSAwLCBjb21taXNzaW9uX3R5cGUgPSBzdHJhdGVneS5jb21taXNzaW9uLnBlcmNlbnQsIGNvbW1pc3Npb25fdmFsdWUgPSAwLjAyLCBzbGlwcGFnZSA9IDEpCmJyZWFrb3V0ID0gdGEuaGlnaGVzdChoaWdoLCA1MClbMV0KY2hhbmRlbGllciA9IHRhLmhpZ2hlc3QoaGlnaCwgMjIpIC0gMyAqIHRhLmF0cigyMikKaWYgY2xvc2UgPiBicmVha291dCBhbmQgc3RyYXRlZ3kucG9zaXRpb25fc2l6ZSA9PSAwCiAgICBzdHJhdGVneS5lbnRyeSgiTG9uZyIsIHN0cmF0ZWd5LmxvbmcpCmlmIHN0cmF0ZWd5LnBvc2l0aW9uX3NpemUgPiAwIGFuZCBjbG9zZSA8IGNoYW5kZWxpZXIKICAgIHN0cmF0ZWd5LmNsb3NlKCJMb25nIikK&symbol=XLE&tf=1D&ref=gh-study-chandelier-trend-breakout-xle)**: no account needed.
 **[Read the full study](https://sidechair.trading/backtests/chandelier-trend-breakout-xle?ref=gh-study-chandelier-trend-breakout-xle)**: trades, years and limits.
 
-50-day breakout with a chandelier exit on XLE, tested Jan 2007 to Dec 2026 on 5,012 daily bars: 51 trades, 41% won, profit factor 1.31, net +42% against +109% for buy and hold.
+50-day breakout with a chandelier exit on XLE, tested Jan 2007 to Dec 2026 on 5,021 daily bars: 51 trades, 41% won, profit factor 1.28, net +38% against +96% for buy and hold.
 
 ## Rules
 
@@ -15,25 +15,25 @@
 
 | Measure | Result |
 |---|---|
-| Net profit | $42,123 (+42.1%) |
-| Final equity | $142,123 |
-| Buy and hold return | +109.0% |
-| Yearly growth, strategy | +1.8% |
-| Yearly growth, buy and hold | +3.8% |
+| Net profit | $37,728 (+37.7%) |
+| Final equity | $137,728 |
+| Buy and hold return | +96.2% |
+| Yearly growth, strategy | +1.6% |
+| Yearly growth, buy and hold | +3.4% |
 | Trades | 51 |
 | Win rate | 41.2% (21 of 51) |
-| Profit factor | 1.31 |
-| Max drawdown, strategy | $44,103 (33.2%) |
-| Max drawdown, buy and hold | 75.9% |
-| Average trade | $826 (+1.03%) |
-| Average win | $8,540 |
-| Average loss | $4,574 |
-| Largest win | $31,266 |
-| Largest loss | $10,787 |
-| Time in the market | 28% |
-| Commission paid | $2,129 on $100,000 starting capital |
+| Profit factor | 1.28 |
+| Max drawdown, strategy | $52,635 (37.6%) |
+| Max drawdown, buy and hold | 76.7% |
+| Average trade | $740 (+0.95%) |
+| Average win | $8,155 |
+| Average loss | $4,451 |
+| Largest win | $30,309 |
+| Largest loss | $10,113 |
+| Time in the market | 27% |
+| Commission paid | $2,099 on $100,000 starting capital |
 
-Figures from the study page, updated December 17, 2026.
+Figures from the study page, updated December 30, 2026. Net profit counts any open trade. Max drawdown is the worst fall from a closing high to a later close, open trades included.
 
 ## Costs and assumptions
 

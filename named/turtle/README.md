@@ -1,6 +1,6 @@
 # Turtle 20/10 breakout
 
-**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02Ci8vIExvbmcgb25seS4gQnV5IGEgY2xvc2UgYWJvdmUgdGhlIDIwLWRheSBoaWdoLgovLyBTZWxsIGEgY2xvc2UgYmVsb3cgdGhlIDEwLWRheSBsb3cgb3IgMiBBVFIgdW5kZXIgdGhlIHNpZ25hbCBjbG9zZS4Kc3RyYXRlZ3koIlR1cnRsZSAyMC8xMCBicmVha291dCIsIG92ZXJsYXkgPSB0cnVlLCBpbml0aWFsX2NhcGl0YWwgPSAxMDAwMCwgZGVmYXVsdF9xdHlfdHlwZSA9IHN0cmF0ZWd5LnBlcmNlbnRfb2ZfZXF1aXR5LCBkZWZhdWx0X3F0eV92YWx1ZSA9IDEwMCwgY29tbWlzc2lvbl90eXBlID0gc3RyYXRlZ3kuY29tbWlzc2lvbi5wZXJjZW50LCBjb21taXNzaW9uX3ZhbHVlID0gMC4wNSwgc2xpcHBhZ2UgPSAyKQoKaGkgPSB0YS5oaWdoZXN0KGhpZ2gsIDIwKVsxXQpsbyA9IHRhLmxvd2VzdChsb3csIDEwKVsxXQpuID0gdGEuYXRyKDIwKQp2YXIgZmxvYXQgc3RvcFB4ID0gbmEKcGxvdChoaSwgY29sb3IgPSBjb2xvci5ncmVlbikKcGxvdChsbywgY29sb3IgPSBjb2xvci5yZWQpCmlmIHN0cmF0ZWd5LnBvc2l0aW9uX3NpemUgPT0gMCBhbmQgY2xvc2UgPiBoaQogICAgc3RvcFB4IDo9IGNsb3NlIC0gMiAqIG4KICAgIHN0cmF0ZWd5LmVudHJ5KCJMb25nIiwgc3RyYXRlZ3kubG9uZykKaWYgc3RyYXRlZ3kucG9zaXRpb25fc2l6ZSA-IDAgYW5kIChjbG9zZSA8IGxvIG9yIGNsb3NlIDwgc3RvcFB4KQogICAgc3RyYXRlZ3kuY2xvc2UoIkxvbmciKQo&symbol=SPY&tf=1D&ref=gh-strat-turtle)**: no account needed.
+**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02Ci8vIExvbmcgb25seS4gQnV5IGEgY2xvc2UgYWJvdmUgdGhlIDIwLWRheSBoaWdoLgovLyBTZWxsIGEgY2xvc2UgYmVsb3cgdGhlIDEwLWRheSBsb3cgb3IgMiBBVFIgdW5kZXIgdGhlIHNpZ25hbCBjbG9zZS4Kc3RyYXRlZ3koIlR1cnRsZSAyMC8xMCBicmVha291dCIsIG92ZXJsYXkgPSB0cnVlLCBpbml0aWFsX2NhcGl0YWwgPSAxMDAwMCwgZGVmYXVsdF9xdHlfdHlwZSA9IHN0cmF0ZWd5LnBlcmNlbnRfb2ZfZXF1aXR5LCBkZWZhdWx0X3F0eV92YWx1ZSA9IDEwMCwgY29tbWlzc2lvbl90eXBlID0gc3RyYXRlZ3kuY29tbWlzc2lvbi5wZXJjZW50LCBjb21taXNzaW9uX3ZhbHVlID0gMC4wNSwgc2xpcHBhZ2UgPSAyLCBtYXJnaW5fbG9uZyA9IDUwLCBtYXJnaW5fc2hvcnQgPSA1MCkKCmhpID0gdGEuaGlnaGVzdChoaWdoLCAyMClbMV0KbG8gPSB0YS5sb3dlc3QobG93LCAxMClbMV0KbiA9IHRhLmF0cigyMCkKdmFyIGZsb2F0IHN0b3BQeCA9IG5hCnBsb3QoaGksIGNvbG9yID0gY29sb3IuZ3JlZW4pCnBsb3QobG8sIGNvbG9yID0gY29sb3IucmVkKQppZiBzdHJhdGVneS5wb3NpdGlvbl9zaXplID09IDAgYW5kIGNsb3NlID4gaGkKICAgIHN0b3BQeCA6PSBjbG9zZSAtIDIgKiBuCiAgICBzdHJhdGVneS5lbnRyeSgiTG9uZyIsIHN0cmF0ZWd5LmxvbmcpCmlmIHN0cmF0ZWd5LnBvc2l0aW9uX3NpemUgPiAwIGFuZCAoY2xvc2UgPCBsbyBvciBjbG9zZSA8IHN0b3BQeCkKICAgIHN0cmF0ZWd5LmNsb3NlKCJMb25nIikK&symbol=SPY&tf=1D&ref=gh-strat-turtle)**: no account needed.
 
 ## Rules (our version)
 
@@ -12,19 +12,20 @@
 
 ## Tested on SPY, daily bars
 
-Dec 27, 2016 to Dec 23, 2026.
+Jan 3, 2017 to Dec 29, 2026.
 
 | Measure | Result |
 |---|---|
-| Return | +98.8% |
-| Buy and hold | +224.1% |
-| Closed trades | 48 |
-| Win rate | 52.08% |
-| Profit factor | 3.022 |
-| Max drawdown | 6.34% |
+| Return | +99.1% |
+| Buy and hold | +227.2% |
+| Closed trades | 47 |
+| Win rate | 53.19% |
+| Profit factor | 3.028 |
+| Max drawdown | 9.68% |
 
-Read Dec 23, 19:15 UTC, with that day's bar still open.
+Read December 30, 2026, on finished daily bars.
 Return counts any open trade.
+Max drawdown is the worst fall from a closing high to a later close, open trades included.
 Costs: 0.05% commission, 2 ticks slippage, $10,000 account, 100% of equity per trade.
 
 Source: [turtle.pine](turtle.pine). [All strategies](../../README.md).

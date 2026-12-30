@@ -3,7 +3,7 @@
 **[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02CnN0cmF0ZWd5KCIyMDAtZGF5IHRyZW5kIGZpbHRlciwgU1BZIiwgb3ZlcmxheSA9IHRydWUsIGluaXRpYWxfY2FwaXRhbCA9IDEwMDAwMCwgZGVmYXVsdF9xdHlfdHlwZSA9IHN0cmF0ZWd5LnBlcmNlbnRfb2ZfZXF1aXR5LCBkZWZhdWx0X3F0eV92YWx1ZSA9IDk1LCBweXJhbWlkaW5nID0gMCwgY29tbWlzc2lvbl90eXBlID0gc3RyYXRlZ3kuY29tbWlzc2lvbi5wZXJjZW50LCBjb21taXNzaW9uX3ZhbHVlID0gMC4wMiwgc2xpcHBhZ2UgPSAxKQp0cmVuZCA9IHRhLnNtYShjbG9zZSwgMjAwKQppZiBjbG9zZSA-IHRyZW5kIGFuZCBzdHJhdGVneS5wb3NpdGlvbl9zaXplID09IDAKICAgIHN0cmF0ZWd5LmVudHJ5KCJMb25nIiwgc3RyYXRlZ3kubG9uZykKaWYgY2xvc2UgPCB0cmVuZCBhbmQgc3RyYXRlZ3kucG9zaXRpb25fc2l6ZSA-IDAKICAgIHN0cmF0ZWd5LmNsb3NlKCJMb25nIikK&symbol=SPY&tf=1D&ref=gh-study-200-day-trend-filter-spy)**: no account needed.
 **[Read the full study](https://sidechair.trading/backtests/200-day-trend-filter-spy?ref=gh-study-200-day-trend-filter-spy)**: trades, years and limits.
 
-200-day trend filter on SPY, tested Jan 2007 to Dec 2026 on 5,021 daily bars: 60 trades, 32% won, profit factor 2.92, net +219% against +389% for buy and hold.
+200-day trend filter on SPY, tested Jan 2007 to Dec 2026 on 5,021 daily bars: 60 trades, 32% won, profit factor 2.92, net +218% against +389% for buy and hold.
 
 ## Rules
 
@@ -15,25 +15,25 @@
 
 | Measure | Result |
 |---|---|
-| Net profit | $218,917 (+218.9%) |
-| Final equity | $318,917 |
+| Net profit | $218,477 (+218.5%) |
+| Final equity | $318,477 |
 | Buy and hold return | +389.4% |
 | Yearly growth, strategy | +6.0% |
 | Yearly growth, buy and hold | +8.3% |
 | Trades | 60 |
 | Win rate | 31.7% (19 of 60) |
 | Profit factor | 2.92 |
-| Max drawdown, strategy | $30,999 (13.4%) |
+| Max drawdown, strategy | $54,412 (21.4%) |
 | Max drawdown, buy and hold | 56.5% |
-| Average trade | $3,649 (+2.42%) |
-| Average win | $17,522 |
+| Average trade | $3,641 (+2.42%) |
+| Average win | $17,499 |
 | Average loss | $2,781 |
-| Largest win | $65,727 |
-| Largest loss | $7,510 |
+| Largest win | $65,599 |
+| Largest loss | $7,497 |
 | Time in the market | 73% |
-| Commission paid | $3,662 on $100,000 starting capital |
+| Commission paid | $3,656 on $100,000 starting capital |
 
-Figures from the study page, updated December 17, 2026.
+Figures from the study page, updated December 30, 2026. Net profit counts any open trade. Max drawdown is the worst fall from a closing high to a later close, open trades included.
 
 ## Costs and assumptions
 

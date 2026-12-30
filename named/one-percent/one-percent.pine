@@ -1,6 +1,6 @@
 //@version=6
 // Long only. Buy a 1-3% green candle, trail under the prior low.
-strategy("1 percent candle rule", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2)
+strategy("1 percent candle rule", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2, margin_long = 50, margin_short = 50)
 
 body = (close - open) / open * 100
 var float trail = na

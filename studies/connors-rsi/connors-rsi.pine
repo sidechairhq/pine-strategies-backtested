@@ -1,5 +1,5 @@
 //@version=6
-strategy("Connors RSI pullback", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2)
+strategy("Connors RSI pullback", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2, margin_long = 50, margin_short = 50)
 // Long only. In an uptrend (close over the 200-day average), buy when Connors RSI drops below 10.
 // Sell when the close is back above its 5-day average.
 streak = 0.0

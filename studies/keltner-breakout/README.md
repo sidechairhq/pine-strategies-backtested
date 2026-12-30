@@ -1,6 +1,6 @@
 # Keltner channel breakout on QQQ: backtest results
 
-**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02CnN0cmF0ZWd5KCJLZWx0bmVyIGNoYW5uZWwgYnJlYWtvdXQiLCBvdmVybGF5ID0gdHJ1ZSwgaW5pdGlhbF9jYXBpdGFsID0gMTAwMDAsIGRlZmF1bHRfcXR5X3R5cGUgPSBzdHJhdGVneS5wZXJjZW50X29mX2VxdWl0eSwgZGVmYXVsdF9xdHlfdmFsdWUgPSAxMDAsIGNvbW1pc3Npb25fdHlwZSA9IHN0cmF0ZWd5LmNvbW1pc3Npb24ucGVyY2VudCwgY29tbWlzc2lvbl92YWx1ZSA9IDAuMDUsIHNsaXBwYWdlID0gMikKLy8gTG9uZyBvbmx5LiBCdXkgb24gYSBjbG9zZSBhYm92ZSB0aGUgdXBwZXIgS2VsdG5lciBiYW5kICgyMCBFTUEsIDIgeCBBVFIgMTApLiBTZWxsIG9uIGEgY2xvc2UgYmVsb3cgdGhlIG1pZGRsZSBsaW5lLgpbbWlkLCB1cHBlciwgbG93ZXJdID0gdGEua2MoY2xvc2UsIDIwLCAyKQpwbG90KG1pZCwgY29sb3IgPSBjb2xvci5ncmF5KQpwbG90KHVwcGVyLCBjb2xvciA9IGNvbG9yLmdyZWVuKQppZiBjbG9zZSA-IHVwcGVyCiAgICBzdHJhdGVneS5lbnRyeSgiTG9uZyIsIHN0cmF0ZWd5LmxvbmcpCmlmIGNsb3NlIDwgbWlkCiAgICBzdHJhdGVneS5jbG9zZSgiTG9uZyIpCg&symbol=QQQ&tf=1D&ref=gh-study-keltner-breakout)**: no account needed.
+**[Run it in your browser](https://sidechair.trading/pine?insert=Ly9AdmVyc2lvbj02CnN0cmF0ZWd5KCJLZWx0bmVyIGNoYW5uZWwgYnJlYWtvdXQiLCBvdmVybGF5ID0gdHJ1ZSwgaW5pdGlhbF9jYXBpdGFsID0gMTAwMDAsIGRlZmF1bHRfcXR5X3R5cGUgPSBzdHJhdGVneS5wZXJjZW50X29mX2VxdWl0eSwgZGVmYXVsdF9xdHlfdmFsdWUgPSAxMDAsIGNvbW1pc3Npb25fdHlwZSA9IHN0cmF0ZWd5LmNvbW1pc3Npb24ucGVyY2VudCwgY29tbWlzc2lvbl92YWx1ZSA9IDAuMDUsIHNsaXBwYWdlID0gMiwgbWFyZ2luX2xvbmcgPSA1MCwgbWFyZ2luX3Nob3J0ID0gNTApCi8vIExvbmcgb25seS4gQnV5IG9uIGEgY2xvc2UgYWJvdmUgdGhlIHVwcGVyIEtlbHRuZXIgYmFuZCAoMjAgRU1BLCAyIHggQVRSIDEwKS4gU2VsbCBvbiBhIGNsb3NlIGJlbG93IHRoZSBtaWRkbGUgbGluZS4KW21pZCwgdXBwZXIsIGxvd2VyXSA9IHRhLmtjKGNsb3NlLCAyMCwgMikKcGxvdChtaWQsIGNvbG9yID0gY29sb3IuZ3JheSkKcGxvdCh1cHBlciwgY29sb3IgPSBjb2xvci5ncmVlbikKaWYgY2xvc2UgPiB1cHBlcgogICAgc3RyYXRlZ3kuZW50cnkoIkxvbmciLCBzdHJhdGVneS5sb25nKQppZiBjbG9zZSA8IG1pZAogICAgc3RyYXRlZ3kuY2xvc2UoIkxvbmciKQo&symbol=QQQ&tf=1D&ref=gh-study-keltner-breakout)**: no account needed.
 
 ## Rules
 
@@ -10,18 +10,18 @@ Orders fill at the next bar's open. One position, the whole account.
 
 ## Results: QQQ, 1D bars
 
-Dec 27, 2016 to Dec 24, 2026.
+Jan 3, 2017 to Dec 29, 2026.
 
 | Measure | Result |
 |---|---|
-| Return | +65.3% |
-| Buy and hold | +466.9% |
-| Trades | 47 |
-| Win rate | 53.19% |
-| Profit factor | 2.038 |
-| Max drawdown | 10.48% |
+| Return | +67.2% |
+| Buy and hold | +465.5% |
+| Trades | 46 |
+| Win rate | 54.35% |
+| Profit factor | 2.061 |
+| Max drawdown | 18.06% |
 
-Read Dec 24, 16:14 UTC, with that day's bar still open. Return counts any open trade.
+Read December 30, 2026, on finished daily bars. Return counts any open trade. Max drawdown is the worst fall from a closing high to a later close, open trades included.
 
 ## Costs and assumptions
 

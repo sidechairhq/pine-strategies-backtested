@@ -7,10 +7,11 @@ daysAfter  = input.int(3, "Sessions held after the month starts", minval = 1, ma
 // Weekdays still to come this month after today. A market holiday on a weekday counts as a session here.
 daysInMonth = dayofmonth(timestamp(year, month + 1, 1, 12, 0) - 86400000)
 int weekdaysLeft = 0
-for d = dayofmonth + 1 to daysInMonth
-    dow = dayofweek(timestamp(year, month, d, 12, 0))
-    if dow != dayofweek.saturday and dow != dayofweek.sunday
-        weekdaysLeft += 1
+if dayofmonth < daysInMonth
+    for d = dayofmonth + 1 to daysInMonth
+        dow = dayofweek(timestamp(year, month, d, 12, 0))
+        if dow != dayofweek.saturday and dow != dayofweek.sunday
+            weekdaysLeft += 1
 
 var int sessionOfMonth = 0
 sessionOfMonth := month != month[1] ? 1 : sessionOfMonth + 1

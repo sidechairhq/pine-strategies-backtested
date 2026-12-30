@@ -3,7 +3,7 @@ strategy("VWAP reversion, SPY", overlay = true, initial_capital = 100000, defaul
 [vw, upper, lower] = ta.vwap(hlc3, session.isfirstbar, 1.5)
 [vw3, upper3, lower3] = ta.vwap(hlc3, session.isfirstbar, 3)
 minsIn = (hour - 9) * 60 + minute - 30
-lastBar = hour == 15 and minute >= 45
+lastBar = minsIn >= 375 or session.islastbar
 canTrade = minsIn >= 30 and not lastBar
 if canTrade and strategy.position_size == 0 and close < lower
     strategy.entry("Long", strategy.long)

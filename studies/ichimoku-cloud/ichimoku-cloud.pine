@@ -1,5 +1,5 @@
 //@version=6
-strategy("Ichimoku cloud trend", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2)
+strategy("Ichimoku cloud trend", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 100, commission_type = strategy.commission.percent, commission_value = 0.05, slippage = 2, margin_long = 50, margin_short = 50)
 // Long only. Buy when the close is above the cloud and the Tenkan is above the Kijun.
 // Sell when the close drops below the Kijun.
 donchianMid(len) => (ta.highest(high, len) + ta.lowest(low, len)) / 2

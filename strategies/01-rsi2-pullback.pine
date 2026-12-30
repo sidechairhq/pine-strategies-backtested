@@ -1,7 +1,7 @@
 //@version=6
 // Long only. Buy a 2-day RSI under 10 while price is above its 200-day average.
 // Sell when price closes above its 5-day average, after 20 days, or on a 10% stop.
-strategy("RSI(2) pullback", overlay = true, initial_capital = 100000, default_qty_type = strategy.percent_of_equity, default_qty_value = 95, pyramiding = 0, commission_type = strategy.commission.percent, commission_value = 0.02, slippage = 1)
+strategy("RSI(2) pullback", overlay = true, initial_capital = 100000, default_qty_type = strategy.percent_of_equity, default_qty_value = 95, pyramiding = 0, margin_long = 50, commission_type = strategy.commission.percent, commission_value = 0.02, slippage = 1)
 
 rsiLen = input.int(2, "RSI length", minval = 1)
 rsiBuy = input.float(10, "Buy below")
