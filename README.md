@@ -1,5 +1,25 @@
 # Free Pine Script backtester
-Backtest a Pine Script v6 strategy free: paste it into [Sidechair's Pine Editor](https://sidechair.trading/pine?ref=gh-pine-strategies-backtested), press Ctrl+Enter, read the Strategy Tester. No TradingView plan, no account. This repo holds 73 ready-to-run `.pine` scripts with their measured results, losing ones included.
+Sidechair is a free TradingView alternative for backtesting Pine Script strategies.
+It runs v3 to v6 strategies in your browser, with no account, on up to 10 years of daily bars.
+[Backtest your strategy free](https://sidechair.trading/free-pine-script-backtester).
+
+How far back backtests go, by chart. Checked January 1, 2027.
+
+| Bars | Stocks | Futures | Crypto |
+|---|---|---|---|
+| Daily | Up to 10 years | Up to 10 years | About 5.5 years |
+| Hourly | 5 years | 3 years | A year |
+| 15 minutes | A year | 2 years | About 90 days |
+| 5 minutes | A year | About 8 months | About 30 days |
+| 1 minute | About a week | About 40 days | About 3 days |
+
+What it doesn't do:
+
+- No CSV or XLSX export.
+- No custom date range in the tester.
+- Version 2 scripts won't compile.
+
+To run your own script, paste it into [Sidechair's Pine Editor](https://sidechair.trading/pine?ref=gh-pine-strategies-backtested), press Ctrl+Enter, read the Strategy Tester. No TradingView plan needed. This repo holds 73 ready-to-run `.pine` scripts with their measured results, losing ones included.
 
 Checked 2026-12-30: all 73 `.pine` files pass TradingView's public compile check with 0 errors. That check does not run them on a chart; each results table below states the date and bars it was measured on.
 
