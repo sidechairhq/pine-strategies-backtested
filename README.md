@@ -13,6 +13,8 @@ How far back backtests go, by chart. Checked January 1, 2027.
 | 5 minutes | A year | About 8 months | About 30 days |
 | 1 minute | About a week | About 40 days | About 3 days |
 
+Every plan charts this much. Pro tests 5-minute charts as far back as 2003 on US stocks.
+
 What it doesn't do:
 
 - No CSV or XLSX export.
